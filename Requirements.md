@@ -4,7 +4,7 @@
 
 **You are responsible to return each piece in working order at the mini-project end, or you will be charged a replacement cost and deducted points from the miniproject score.**
 
-![Loaned hardware](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/blob/master/loaned_hardware.jpg)
+![Loaned hardware](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/blob/master/loaned_hardware.jpg)
 
 ## You Provide
 
