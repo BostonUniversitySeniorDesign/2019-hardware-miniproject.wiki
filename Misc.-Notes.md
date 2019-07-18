@@ -1,3 +1,8 @@
+## Making SD card
+
+We recommend extracting the .img file from the .zip file before burning to the SD card.
+It should take up to about 15 minutes to write the SD card.
+
 
 ## Editing video
 
