@@ -1,8 +1,7 @@
 Any model Raspberry Pi, including the Pi Zero W, can be used for this miniproject.
 The essential task is to estimate relative numbers of automobiles traveling a segment of road vs. time.
-Specifically, how many automobiles pass a road segment per 10 minute interval.
-In general, we don't have enough CPU computing power to track cars frame-by-frame.
-What we can do instead is to deliberately just update once every second or few seconds and assume by then the cars we already counted have passed out of our region of interest.
+In general, we don't have enough Pi CPU computing power to track cars frame-by-frame or use advanced machine learning techniques.
+We can instead deliberately just update once every second or few seconds and assume by then the cars we already counted have passed out of our region of interest.
 
 This problem is representative of many Senior Design projects and real world projects in that you don't have enough CPU computational power, don't have a wide array of sensors, or enough battery power, etc. to track things exactly.
 Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
@@ -13,33 +12,23 @@ The overall miniproject structure is like:
 2. collect sensor (video) data and **process that data _on the embedded system_ to a count of automobiles in each video frame** and uploads this to the cloud service
 3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  Plots are generated in the cloud service.
 
-## Operating system
-
-This category is 10% of the miniproject grade.
-There are very large numbers of tutorials on the web for this portion.
-
-You are responsible to:
-
-1. obtain a micro SD card -- we suggest a 16 GB or larger, with Class 10 / UHS-1 performance or better. This costs about $10 and you can keep it for yourself after the project.
-2. Install an operating system for the Pi on the micro SD card.
-3. install an SSH client on your computer to communicate with the Pi's SSH server that you enabled.
-4. retrieve the Pi's unique serial number in `/proc/cpuinfo` and put as file `.serial_number` in the top of your miniproject GitHub repo.
-
+10% of the miniproject grade is for the automation quality of your overall system--that the Pi boots, processes video, sends car counts to the cloud and cloud generates plots without human intervention besides powering up the Pi.
 
 ## Programming
 
-35% of the miniproject grade is for the effectiveness, code quality, and output quality of the working code uploaded to GitHub and made accessible to Senior Capstone staff.
+30% of the miniproject grade is for the effectiveness of the miniproject code uploaded to your Senior Capstone GitHub repo.
 The staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
 
 We expect you will upload to the cloud service for each processed video segment the estimated number of cars traveling the road segment per time interval (10 minute interval or less).
 The idea is that you couldn't upload all the video or store all the video on the SD card.
 
-Assume the camera will be in one location.
-Pick one location you like that has a reasonable amount of traffic i.e. not a dead end street or alleyway.
+## Cloud
+
+30% of the miniproject grade is for the effectiveness of the cloud service used to collect and plot the data.
 
 ## Report
 
-35% of the miniproject grade is for the report.
+30% of the miniproject grade is for the report.
 Roughly the equivalent of a 2 page report (not counting images, video) is expected.
 We aren't concerned with exact report length, just get your message across well.
 
@@ -58,19 +47,18 @@ When grading, we are assuming this is perhaps the first time you've tried to pro
 
 ## Individual contribution
 
-20% of the grade is based on evidence of individual contribution to the project as seen from software and design contribution.
+The final individual grade is based on each student's contribution.
 Your team should indicate in your Wiki who did what. For example:
 
 * Jane: coding for video acquisition, autosaving processed data to disk
 * Jack: installed OS, optimized counting algorithm parameters
 
 
-## Scoring notes
+## Grading notes
 
-What we are most looking for is that:
+We are looking for:
 
-1. Pi boots and runs program by itself
+1. Pi boots, runs program, uploads car counts to cloud, cloud generates plots by itself--a human doesn't have to manually intervene except to initially power up the Pi.
 2. This program outputs a small data file of car count vs. time, having processed the video onboard the Pi to produce this output file
-3. You generate plot(s) on your laptop having copied over this small output data file, and can explain what you did in a reasonable way.
-
-Just having unprocessed video and hand-counted cars would be only a portion of what is required, missing the main point of processing the video to extract information.
+3. The cloud generated plot(s) are from data uploaded while your system in running e.g. periodically during the day/night
+4. You can explain your individual technical contributions
