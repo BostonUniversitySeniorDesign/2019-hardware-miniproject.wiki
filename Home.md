@@ -1,8 +1,9 @@
+The 2019 miniproject involves taking readings from a sensor on an IoT device, processing the data onboard the IoT device and sending the traffic counts to a cloud service for plotting/viewing.
+In this case, the sensor is a Raspberry Pi Zero W with a PiCamera module and we show examples from Azure IoT.
 
 [![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
-It is perhaps easier and certainly far less computationally expensive to solve this problem without OpenCV.
-Notice the
+This plot shows the
 [motion signal](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/blob/master/motdet.py)
 from the PiCamera library.
 The motion data is a high SNR signal for stable camera platforms.
