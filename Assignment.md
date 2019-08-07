@@ -7,11 +7,11 @@ What we can do instead is to deliberately just update once every second or few s
 This problem is representative of many Senior Design projects and real world projects in that you don't have enough CPU computational power, don't have a wide array of sensors, or enough battery power, etc. to track things exactly.
 Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
 
-The fundamental reason for (and expectations for) this assignment is to bring everyone's skill level up for tasks like:
+The overall miniproject structure is like:
 
 1. load an embedded computer with a program that [runs by itself](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/wiki/Prototyping#running-unattended-code) (without keyboard, monitor)
-2. collect sensor (video) data and **process that data _on the embedded system_ to a small output file** (automobiles per unit time filesize is kilobytes or megabytes instead of raw video gigabytes or terabytes)
-3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  The plots would typically be generated on your laptop from the data file output from the Pi.
+2. collect sensor (video) data and **process that data _on the embedded system_ to a count of automobiles in each video frame** and uploads this to the cloud service
+3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  Plots are generated in the cloud service.
 
 ## Operating system
 
@@ -28,19 +28,13 @@ You are responsible to:
 
 ## Programming
 
-35% of the miniproject grade is for the effectiveness, code quality, and output quality of the working code uploaded to GitHub and made accessible to EC463 staff.
-EC463 staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
+35% of the miniproject grade is for the effectiveness, code quality, and output quality of the working code uploaded to GitHub and made accessible to Senior Capstone staff.
+The staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
 
-We expect you will output a file that contains estimated number of cars traveling the road segment per time interval (10 minute interval or less).
-It isn't necessary to make a database for this.
-For example, it could be simply a CSV or HDF5 file with timestamps and estimated number of cars per time interval.
-The idea is that you couldn't store all the video on the SD card, you would store only this output file which is far smaller in filesize than the video.
-
-We know that most EC463 students don't have background in machine learning / computer vision--which are not needed for this project.
-We and your future supervisors and colleagues expect that you can make a reasonable first pass at this task using readily available information and examples.
+We expect you will upload to the cloud service for each processed video segment the estimated number of cars traveling the road segment per time interval (10 minute interval or less).
+The idea is that you couldn't upload all the video or store all the video on the SD card.
 
 Assume the camera will be in one location.
-The algorithm doesn't have to work at multiple camera locations e.g. highway vs. street.
 Pick one location you like that has a reasonable amount of traffic i.e. not a dead end street or alleyway.
 
 ## Report
@@ -58,7 +52,7 @@ In the report, explain your results with content including:
 * Estimate the system performance with regard to false detection and false negatives, i.e. compare with what you counted by manually looking at a short segment of video.
 * How do you think the system could be improved? (E.g. accuracy, energy)
 * explain a bit about your chosen algorithm. Chances are you're using library functions--why did you choose them? (Performance, accuracy, ...)
-* from the output file you created (for example, CSV, HDF5, etc.) plot the estimated number of cars traveling the road segment per ten minute time interval
+* plot the estimated number of cars traveling the road segment per ten minute time interval
 
 When grading, we are assuming this is perhaps the first time you've tried to process streaming video.
 
