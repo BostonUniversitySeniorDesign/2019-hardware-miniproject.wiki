@@ -8,6 +8,7 @@ Feel free to use another cloud service if you prefer.
 This plot shows the
 [motion signal](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/blob/master/motdet.py)
 from the PiCamera library.
+The circle indicating the moving car(s) location and number of cars in the image are overlaid in post-processing onboard the Pi.
 The motion data is a high SNR signal for stable camera platforms.
 Cars normally travel in lanes -- a
 [parallel 1-D](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/wiki/Non-CV-ML-approaches)
