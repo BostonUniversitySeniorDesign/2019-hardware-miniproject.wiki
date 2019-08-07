@@ -5,7 +5,7 @@ Feel free to use another cloud service if you prefer.
 
 [![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
-This plot shows the
+Click the image above to show a video of the
 [motion signal](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/blob/master/motdet.py)
 from the PiCamera library.
 The circle indicating the moving car(s) location and number of cars in the image are overlaid in post-processing onboard the Pi.
