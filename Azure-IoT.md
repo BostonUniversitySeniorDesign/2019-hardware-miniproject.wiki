@@ -6,3 +6,8 @@ Here we show an [example from Azure IoT](https://picamera.azureiotcentral.com).
 
 1. configure [Azure IoT application](https://docs.microsoft.com/en-us/azure/iot-central/tutorial-define-device-type)
 2. add a [real device](https://docs.microsoft.com/en-us/azure/iot-central/tutorial-add-device) -- the Pi
+
+
+## Reference
+
+* Raspberry Pi Python to [Azure IoT](https://docs.microsoft.com/en-us/azure/iot-central/howto-connect-raspberry-pi-python)
