@@ -35,7 +35,7 @@ When grading, we are assuming this is perhaps the first time you've tried to pro
 ## Individual contribution
 
 The final individual grade is based on each student's contribution.
-Your team should indicate in your Wiki who did what. For example:
+Your team should indicate in your Wiki **and by the Git commit history** who did what. For example:
 
 * Jane: coding for video acquisition, autosaving processed data to disk
 * Jack: installed OS, optimized counting algorithm parameters
