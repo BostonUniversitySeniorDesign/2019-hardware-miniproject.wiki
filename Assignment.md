@@ -7,15 +7,14 @@ Grade segment breakdown:
 
 * 10%: automobile traffic rate program runs by itself, logging reduced data to disk or cloud upon connecting DC power to the Pi without human intervention
 * 5%: Pi has SSH server running for remote management
-* 5%: acquiring video on the Pi using the PiCamera 
+* 10%: acquiring video on the Pi using the PiCamera 
 * 15%: logged data rate is less than about 10 kilobytes per minute. It's fine to also store video for debugging.
-* 15%: the video processing to relative automobile traffic rate is done on the Pi. The staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
-
-* 20%: Plot for each processed video segment the estimated number of cars traveling the road segment per time interval. The plot can be generated in cloud or on laptop, using data uploaded to the cloud or retrieved from the Pi (e.g. over SSH).
+* 20%: the video processing to relative automobile traffic rate is done on the Pi. The staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
+* 15%: Plot for each processed video segment the estimated number of cars traveling the road segment per time interval. The plot can be generated in cloud or on laptop, using data uploaded to the cloud or retrieved from the Pi (e.g. over SSH).
 
 ## Report
 
-30% of the miniproject grade is for the report.
+25% of the miniproject grade is for the report.
 Roughly the equivalent of a 2 page report (not counting images, video) is expected.
 We aren't concerned with exact report length, just get your message across well.
 
