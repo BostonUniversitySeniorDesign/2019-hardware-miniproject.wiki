@@ -1,6 +1,3 @@
-
-## running unattended code
-
 `cron` can be used to run code at bootup, or `/etc/rc.local`.
 
 Example `crontab -e`:
