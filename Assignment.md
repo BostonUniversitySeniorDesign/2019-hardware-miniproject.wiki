@@ -15,7 +15,7 @@ Grade segment breakdown:
 ## Report
 
 25% of the miniproject grade is for the report.
-Roughly the equivalent of a 2 page report is expected.
+Roughly the equivalent of a 1-2 page report is expected.
 We aren't concerned with exact report length, just get your message across well.
 
 Please make the report as a **Wiki within your miniproject GitHub repo**.
