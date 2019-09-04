@@ -8,7 +8,7 @@ Instead you have a weak CPU and mediocre sensor, and have to make relative estim
 
 The overall miniproject structure is like:
 
-1. load an embedded computer with a program that [runs by itself](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/wiki/Prototyping#running-unattended-code) (without keyboard, monitor)
+1. load an embedded computer with an operating system and program
 2. collect sensor (video) data and **process that data _on the embedded system_ to a count of automobiles in each video frame** and uploads this to the cloud service
 3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  Plots are generated in the cloud service.
 
