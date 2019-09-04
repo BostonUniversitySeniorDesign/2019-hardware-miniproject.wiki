@@ -4,7 +4,8 @@ This miniproject uses a Raspberry Pi Zero W with a PiCamera module to measure re
 
 Click the image above to show a video of the motion signal from the PiCamera library.
 The circle indicating the moving car(s) location and number of cars in the image are overlaid in post-processing onboard the Pi, using OpenCV and connected components algorithm.
-However, even this level of processing isn't necessary for relative activity counts.
+
+However, this level of processing isn't necessary for relative activity counts.
 The motion data is a high SNR signal for stable camera platforms.
 Cars normally travel in lanes -- a
 [parallel 1-D](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/wiki/Non-CV-ML-approaches)
