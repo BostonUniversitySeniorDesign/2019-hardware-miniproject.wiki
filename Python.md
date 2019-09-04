@@ -3,18 +3,7 @@
 
 There is no need to use Python virtual environments for this project.
 
-## Version
-
-Since most Python programs require Python 3, use commands like:
-
-```sh
-python3 myprog.py
-
-python3 -m pip install mypkg
-```
-
-to ensure that Python 3 instead of Python 2 is used.
-Do not use `sudo` with `pip` to avoid making a big mess.
+avoid using `sudo` with `pip` to avoid making a big mess, to where you may have to wipe and reinstall the operating system.
 
 ## Numpy
 
