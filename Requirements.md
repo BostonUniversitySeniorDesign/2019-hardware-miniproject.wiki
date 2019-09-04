@@ -10,8 +10,6 @@
 
 * micro SD card -- about $10 for 32 GB Class 10 / UHS-1 from MicroCenter *et al*. Cheap/slow/sketchy SD cards slow down the Pi or cause erratic operation. You can keep this card for yourself after the project.
 * (optional) HDMI cable to connect Pi to lab display
-* (optional) any other sensors/hardware you choose. Keep in mind this is a very short time project!
-* (optional) USB power source for Pi outdoor operation (e.g. the $20-$40 battery packs used to charge smartphones)
 
 ## Requirements / Expectations
 
