@@ -6,7 +6,7 @@ The combination of facts below can be
 with the h.264 motion compression data output for example by the
 [PiCamera library](https://picamera.readthedocs.io/en/release-1.13/api_array.html?highlight=motion#pimotionarray).
 
-![FFT-based lane automobile detection](https://raw.githubusercontent.com/BostonUniversitySeniorDesign/2019-miniproject/master/data/out.gif)
+![FFT-based lane automobile detection](https://raw.githubusercontent.com/BostonUniversitySeniorDesign/2019-miniproject/master/examples/out.gif)
 
 
 ## Automobile characteristics
