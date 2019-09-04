@@ -1,5 +1,4 @@
-The 2019 miniproject involves taking readings from a sensor on an IoT device, processing the datastream onboard the IoT device and logging output data.
-This miniproject uses a Raspberry Pi Zero W with a PiCamera module to count cars passing by on a street or highway.
+This miniproject uses a Raspberry Pi Zero W with a PiCamera module to count relative number of cars passing by on a street or highway.
 
 [![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
