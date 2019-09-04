@@ -11,19 +11,17 @@ The overall miniproject structure is like:
 2. collect sensor (video) data and **process that data _on the embedded system_ to a count of automobiles in each video frame** and logs the reduced data to disk or cloud
 3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  Plots are generated in the cloud or on laptop typically.
 
-10% of the miniproject grade is for the automation quality of your overall system--that the Pi boots, processes video, sends relative automobile traffic rates to the cloud or logs to disk without human intervention besides powering up the Pi.
+20% of the miniproject grade is for the automation quality of your overall system--that the Pi boots, processes video, sends relative automobile traffic rates to the cloud or logs to disk without human intervention besides powering up the Pi. We expect the logged data rate will be less than **10 kilobytes per minute**.
+This would be feasible for an IoT device logging data to the cloud over a cellular or Bluetooth connection.
+
 
 ## Programming
 
-30% of the miniproject grade is for the effectiveness of the miniproject code uploaded to your Senior Capstone GitHub repo.
+50% of the miniproject grade is for the effectiveness of the miniproject code uploaded to your Senior Capstone GitHub repo.
 The staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
 
 We expect you will plot for each processed video segment the estimated number of cars traveling the road segment per time interval.
 The idea is that you couldn't upload all the video or store all the video on the SD card.
-
-## Cloud
-
-30% of the miniproject grade is for the effectiveness of the cloud service used to collect and plot the data.
 
 ## Report
 
