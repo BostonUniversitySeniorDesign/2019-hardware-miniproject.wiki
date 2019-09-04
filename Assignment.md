@@ -19,7 +19,7 @@ The overall miniproject structure is like:
 30% of the miniproject grade is for the effectiveness of the miniproject code uploaded to your Senior Capstone GitHub repo.
 The staff may run your code on a Raspberry Pi as part of the evaluation to reproduce your results.
 
-We expect you will upload to the cloud service for each processed video segment the estimated number of cars traveling the road segment per time interval (10 minute interval or less).
+We expect you will plot for each processed video segment the estimated number of cars traveling the road segment per time interval.
 The idea is that you couldn't upload all the video or store all the video on the SD card.
 
 ## Cloud
