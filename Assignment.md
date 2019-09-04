@@ -3,8 +3,7 @@ The essential task is to estimate relative numbers of automobiles traveling a se
 In general, we don't have enough Pi CPU computing power to track cars frame-by-frame or use advanced machine learning techniques.
 We can instead sample periodically and assume cars we already counted have passed out of our region of interest.
 
-This problem is representative of many Senior Design projects and real world projects in that you don't have enough CPU computational power, don't have a wide array of sensors, or enough battery power, etc. to track things exactly.
-Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
+This problem is representative of many Senior Design projects and real world projects in that you have a weak CPU and mediocre sensor and have to make relative estimates.
 
 The overall miniproject structure is like:
 
