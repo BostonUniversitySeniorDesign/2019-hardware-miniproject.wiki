@@ -12,7 +12,7 @@ The overall miniproject structure is like:
 2. collect sensor (video) data and **process that data _on the embedded system_ to a count of automobiles in each video frame** and logs the reduced data to disk or cloud
 3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  Plots are generated in the cloud or on laptop typically.
 
-10% of the miniproject grade is for the automation quality of your overall system--that the Pi boots, processes video, sends car counts to the cloud and cloud generates plots without human intervention besides powering up the Pi.
+10% of the miniproject grade is for the automation quality of your overall system--that the Pi boots, processes video, sends relative automobile traffic rates to the cloud or logs to disk without human intervention besides powering up the Pi.
 
 ## Programming
 
