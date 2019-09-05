@@ -22,7 +22,6 @@ Please note that you need to demonstrate that you can have multiple people acces
 ## Grading
 1. Demonstration of agile development (two sprints at least with release candidates):  10%.
 1. Demonstration of working application (90%):  
-* 
 * Authentication:  10%
 * Database and table design 20%
 * Application:  20%
