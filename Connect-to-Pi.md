@@ -1,18 +1,37 @@
 SSH is often used to remotely access embedded computers.
-[Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/)
-on the Pi by putting an empty file named `ssh` into SD card `/boot` partition on your laptop before first booting the Pi.
+SSH is built-in to MacOS, Linux and Windows 10 from the factory. 
+
+## before putting SD card in Pi
+
+From your laptop with the SD card in your laptop:
+
+1. [Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/) on the Pi by putting an empty file named `ssh` into SD card `/boot` partition on your laptop before first booting the Pi.
+2. edit /boot/config.txt, adding a line 
+  ```ini
+  dtoverlay=dwc2
+  ```
+3. edit /boot/cmdline.txt, inserting inline after `rootwait`:
+  ```ini
+  modules-load=dwc2,g_ether
+  ```
+  ![cmdline.txt](https://cdn-learn.adafruit.com/assets/assets/000/034/995/medium800/raspberry_pi_gether.png?1471837027)
+
+## put SD card into Pi
+
+Connect to the Pi using SSH over micro-USB cable to the "USB" port on the Pi Zero W.
+
+```sh
+ssh pi@raspberrypi.local
+```
+
+default password is `raspberry`
 
 
-You can connect to the Raspberry Pi running Raspbian Lite in several ways, including:
+## Troubleshooting SSH
 
-* [SSH over micro-USB](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget) (most use this)
-* micro-USB to Ethernet adapter (optional, provided by you)
+Some micro-USB cables are "charge-only", they don't make a data connection (or have worn-out data pins).
+There isn't an easy way to tell this besides swapping with a known good micro-USB data cable.
 
-In general, some micro USB cables are "charge-only", they don't make a data connection.
-There isn't an easy way to tell this besides swapping with a known good microUSB data cable.
-
-You also have the option of using an HDMI cable (provided by you) to connect the Pi to an HDMI monitor for initial setup.
-However we expect by project completion that the team has made the Pi boot and run/work by itself, without a monitor constantly plugged in.
 
 **Important** change the Raspberry Pi default password.
 The BU networks are constantly scanned by malware.
@@ -46,3 +65,7 @@ The BU Guest WiFi can be used by emailing `ithelp@bu.edu` with:
 
 1. WiFi MAC address of Pi
 2. that it's for ECE Senior Design
+
+## reference
+
+https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget
