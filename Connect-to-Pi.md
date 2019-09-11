@@ -1,9 +1,9 @@
 SSH is often used to remotely access embedded computers.
 [Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/)
-on the Pi by putting an empty file named `ssh` into SD card `/boot` partition.
+on the Pi by putting an empty file named `ssh` into SD card `/boot` partition on your laptop before first booting the Pi.
 
 
-You can connect to the Raspberry Pi running Raspbian in several ways, including:
+You can connect to the Raspberry Pi running Raspbian Lite in several ways, including:
 
 * [SSH over micro-USB](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget) (most use this)
 * micro-USB to Ethernet adapter (optional, provided by you)
