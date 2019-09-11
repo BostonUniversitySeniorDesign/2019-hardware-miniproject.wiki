@@ -15,3 +15,4 @@ We generally advise **NOT to use "Noobs"** as it requires the graphical desktop.
 On MacOS, Linux and Windows the balenaEtcher program can be used to 
 [make the SD card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
 I usually unzip the Raspbian Lite .zip file before using Etcher as I've found this is more reliable and faster.
+It usually takes about 3-5 minutes to "burn" the .img to the SD card.
