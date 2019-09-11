@@ -3,7 +3,7 @@ SSH is built-in to MacOS, Linux and Windows 10 from the factory.
 
 ## before putting SD card in Pi
 
-From your laptop with the SD card in your laptop, manipulate files **on the SD card** as follows.
+From your laptop with the SD card having the [Pi operating system](https://github.com/BostonUniversitySeniorDesign/2019-hardware-miniproject/wiki/SD-card-&-OS) in your laptop, manipulate files **on the SD card** as follows.
 
 1. [Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/) on the Pi by putting an empty file named `ssh` into SD card `/boot` partition
 2. edit /boot/config.txt, adding a line 
