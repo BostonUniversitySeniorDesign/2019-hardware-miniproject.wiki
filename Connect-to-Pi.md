@@ -42,7 +42,21 @@ The BU networks are constantly scanned by malware.
 Most computers are scanned hundreds or thousands of times a day for vulnerabilities.
 Numerous previous teams have had Raspberry Pi's (and other SSH servers with default passwords) hacked shortly after setup since they didn't change the default password.
 
-### WiFi
+### Linux
+
+Linux is often the OS of choice for working with IoT devices.
+The Pi will show up as:
+
+```sh
+lsusb
+```
+
+```
+ID 0525:a4a2 Netchip Technology, In. Linu-USB Ethernet/RNDIS Gadget
+```
+
+
+## WiFi
 
 You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or WiFi.
 BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`.
