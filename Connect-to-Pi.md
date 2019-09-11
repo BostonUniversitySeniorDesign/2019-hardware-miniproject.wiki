@@ -32,6 +32,10 @@ default password is `raspberry`
 Some micro-USB cables are "charge-only", they don't make a data connection (or have worn-out data pins).
 There isn't an easy way to tell this besides swapping with a known good micro-USB data cable.
 
+If the Pi isn't fully booting, SSH won't work. You can check that it's fully booting to the login prompt with an HDMI monitor in the lab.
+
+If the Pi isn't showing up as an Ethernet gadget on your laptop, SSH won't work. Check that you see the Pi available as a network device via `ifconfig` or `ipconfig` (compare with / without Pi plugged into your laptop)
+
 
 **Important** change the Raspberry Pi default password.
 The BU networks are constantly scanned by malware.
