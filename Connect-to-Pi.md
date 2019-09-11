@@ -25,6 +25,8 @@ You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or
 BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`.
 However, using 802.1x with a Raspberry Pi is not recommended due to risks of others getting your BU login info, with which they could do anything.
 
+In general, using WiFi is harder than using the direct USB connection described above.
+
 ```ini
 network={
 ssid="BU (802.1x)"
