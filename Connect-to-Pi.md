@@ -52,7 +52,7 @@ lsusb
 ```
 
 ```
-ID 0525:a4a2 Netchip Technology, In. Linu-USB Ethernet/RNDIS Gadget
+ID 0525:a4a2 Netchip Technology, In. Linux-USB Ethernet/RNDIS Gadget
 ```
 
 
