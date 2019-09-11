@@ -12,6 +12,6 @@ We generally advise **NOT to use "Noobs"** as it requires the graphical desktop.
 
 ## Making SD card
 
-On MacOS and Linux, generally we use the `dd` program to 
+On MacOS, Linux and Windows the balenaEtcher program can be used to 
 [make the SD card](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
-On Windows, we generally use the balenaEtcher program to make the SD card.
+I usually unzip the Raspbian Lite .zip file before using Etcher as I've found this is more reliable and faster.
