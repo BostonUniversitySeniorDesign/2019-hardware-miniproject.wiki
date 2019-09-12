@@ -3,6 +3,15 @@ This requires the Pi to be on the internet. The Pi Zero W has only 2.4 GHz Wifi,
 
 use `sudo raspi-config`, select Network, and enter the Wifi network SSID and password. Keep in mind others could see this if they read your SD card contents.
 
+## Create Wifi hotspot
+
+This can be done on your phone or laptop.
+Generally it's better on your laptop so you don't use too much phone mobile 4G data.
+
+* Windows: under "mobile hotspot"
+* MacOS: under "internet sharing"
+
+
 ## 802.1x WiFi
 
 You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or WiFi.
