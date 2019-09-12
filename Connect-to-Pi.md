@@ -45,16 +45,20 @@ Numerous previous teams have had Raspberry Pi's (and other SSH servers with defa
 
 ### Linux
 
-Linux is often the OS of choice for working with IoT devices.
-The Pi will show up as:
+
+After plugging in the Pi and waiting 30-60 seconds, type
 
 ```sh
 lsusb
 ```
 
+The Pi will show up as:
+
 ```
 ID 0525:a4a2 Netchip Technology, In. Linux-USB Ethernet/RNDIS Gadget
 ```
+
+Typing `ifconfig` should show a new connection with an IP address in the 169.xxx.xxx.xxx range.
 
 ### Windows
 
