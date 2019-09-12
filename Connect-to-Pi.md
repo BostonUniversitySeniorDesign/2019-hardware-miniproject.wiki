@@ -56,6 +56,16 @@ lsusb
 ID 0525:a4a2 Netchip Technology, In. Linux-USB Ethernet/RNDIS Gadget
 ```
 
+### Windows
+
+If using Windows, Windows 10 is strongly recommended as SSH and Windows Subsystem for Linux are built in from the factory.
+
+Upon plugging in the Pi, within about 10 seconds you'll get a popup about RNDIS device being added. Within about 30-60 seconds you'll see in Windows Device Manager &rarr; Network adapters &rarr; `USB Ethernet/RNDIS Gadget`. 
+If you don't see this device, check that /boot/config.txt and /boot/cmdline.txt are as specified above.
+SSH will not work if the Pi isn't seen in Device Manager.
+
+Check `ipconfig`, that you see an "Ethernet Adapter" with "Autoconfiguration IPv4 Address" in the 169.xxx.xxx.xxx range that appears only when the Pi is connected. 
+
 
 ## WiFi
 
