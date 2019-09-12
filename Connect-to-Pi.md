@@ -15,7 +15,7 @@ If on Windows, don't use Notepad or Wordpad or similar for this as they mess up 
   ```ini
   modules-load=dwc2,g_ether
   ```
-  ![cmdline.txt](https://cdn-learn.adafruit.com/assets/assets/000/034/995/medium800/raspberry_pi_gether.png?1471837027)
+  ![/boot/cmdline.txt](https://raw.githubusercontent.com/BostonUniversitySeniorDesign/2019-hardware-miniproject/master/examples/cmdlinetxt.png)
 
 ## put SD card into Pi
 
