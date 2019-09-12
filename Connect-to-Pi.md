@@ -76,34 +76,6 @@ SSH will not work if the Pi isn't seen in Device Manager.
 Check `ipconfig`, that you see an "Ethernet Adapter" with "Autoconfiguration IPv4 Address" in the 169.xxx.xxx.xxx range that appears only when the Pi is connected. 
 
 
-## WiFi
-
-You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or WiFi.
-BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`.
-However, using 802.1x with a Raspberry Pi is not recommended due to risks of others getting your BU login info, with which they could do anything.
-
-In general, using WiFi is harder than using the direct USB connection described above.
-
-```ini
-network={
-ssid="BU (802.1x)"
-
-key_mgmt=WPA-EAP
-pairwise=CCMP TKIP
-eap=TTLS PEAP MSCHAPV2
-identity="Your BU login"
-password="your Kerberos Password: be aware others can read this file!"
-phase2="auth=MSCHAPV2"
-}
-```
-
-Note that anyone who finds your SD card would be able to read your BU Kerberos password, so I avoid using BU 802.1x WiFi with devices like the Raspberry Pi.
-
-The BU Guest WiFi can be used by emailing `ithelp@bu.edu` with:
-
-1. WiFi MAC address of Pi
-2. that it's for ECE Senior Design
-
 ## reference
 
 https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget
