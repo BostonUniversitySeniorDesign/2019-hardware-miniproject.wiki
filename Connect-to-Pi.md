@@ -60,6 +60,11 @@ ID 0525:a4a2 Netchip Technology, In. Linux-USB Ethernet/RNDIS Gadget
 
 Typing `ifconfig` should show a new connection with an IP address in the 169.xxx.xxx.xxx range.
 
+### MacOS
+
+If using MacOS, MacOS Sierra (10.12) or newer is strongly recommended in general to have the latest development tools.
+Look in Network settings for a `RNDIS/Ethernet Gadget`. If that's not visible, SSH won't work.
+
 ### Windows
 
 If using Windows, Windows 10 is strongly recommended as SSH and Windows Subsystem for Linux are built in from the factory.
