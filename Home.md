@@ -28,7 +28,7 @@ A couple things distinctive about traveling automobiles are that they are
 
 Let's assume the automobiles are restricted to a single lane within our field of view.
 Assuming we're near at a highway interchange or intersection, automobiles tend to stay in their lane.
-This fact can be exploited to reduce a 2-D spatial problem to a 1-D spatial problem per lane.
+This fact can be exploited to reduce a 2-D spatial problem to an ensemble per-lane 1-D spatial motion measurement.
 
 ## Temporal constraints
 
