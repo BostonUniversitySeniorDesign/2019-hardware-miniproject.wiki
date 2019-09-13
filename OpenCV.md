@@ -1,7 +1,5 @@
 
-OpenCV is
-[not necessary](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/wiki/Non-CV-ML-approaches)
-for this project, but for those who so choose, here are some notes (particularly for OpenCV in Python):
+OpenCV is not necessary for this project, but for those who so choose, here are some notes (particularly for OpenCV in Python):
 
 Normally, you don't want (or need) to compile OpenCV on an embedded system as that would take hours and is needlessly difficult.
 For OpenCV in Python in general I simply use
