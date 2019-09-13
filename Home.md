@@ -9,9 +9,7 @@ The circle indicating the moving car(s) location and number of cars in the image
 
 However, this level of processing is not necessary for relative activity counts.
 The motion data is a high SNR signal for stable camera platforms.
-Cars normally travel in lanes -- a
-[parallel 1-D](https://github.com/BostonUniversitySeniorDesign/2019-miniproject/wiki/Non-CV-ML-approaches)
-problem!
+Cars normally travel in lanes -- a parallel 1-D problem.
 
 Computer Vision and Machine Learning algorithms can be burdensome on a CPU like the Pi Zero W
 Consider low-dimensional techniques exploiting the observational geometry--this is a first step to almost any remote sensing problem.
