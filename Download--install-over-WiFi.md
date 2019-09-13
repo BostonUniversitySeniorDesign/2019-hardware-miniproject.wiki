@@ -7,7 +7,6 @@ use `sudo raspi-config`, select Network, and enter the Wifi network SSID and pas
 ## Create Wifi hotspot
 
 This can be done on your phone or laptop.
-Generally it's better on your laptop so you don't use too much phone mobile 4G data.
 
 * Windows: under "mobile hotspot"
 * MacOS: under "internet sharing"
