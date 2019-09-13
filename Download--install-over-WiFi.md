@@ -1,5 +1,5 @@
 You may need to install packages on the Pi, like Picamera, Numpy, and pip.
-This can be done by at least briefly having the Pi connected to the Internet.
+This can be done by temporarily having the Pi connected to the Internet.
 The Pi Zero W has only 2.4 GHz Wifi, so keep that in mind when configuring your phone or laptop hotspot.
 
 use `sudo raspi-config`, select Network, and enter the Wifi network SSID and password. Keep in mind others could see this if they read your SD card contents.
