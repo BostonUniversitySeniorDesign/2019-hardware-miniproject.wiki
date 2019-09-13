@@ -3,7 +3,7 @@ This miniproject uses a Raspberry Pi Zero W with a PiCamera module to measure re
 [![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
 Click the image above to show the 
-[motion vector signal](https://picamera.readthedocs.io/en/release-1.12/recipes2.html#recording-motion-vector-data) 
+[motion vector signal](https://picamera.readthedocs.io/en/latest/recipes2.html#recording-motion-vector-data) 
 from the PiCamera library.
 The circle indicating the moving car(s) location and number of cars in the image are overlaid in post-processing onboard the Pi, using OpenCV and connected components algorithm.
 
