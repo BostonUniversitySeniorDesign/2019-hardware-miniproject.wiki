@@ -1,1 +1,0 @@
-The software miniproject is at: https://github.com/BostonUniversitySeniorDesign/2019-software-miniproject/wiki/Assignment
