@@ -1,5 +1,7 @@
 There is no need to use Python virtual environments for this project.
 
+The example scripts require Python &ge; 3.6, so we strongly urge you to use Raspbian Buster Lite or newer, as older Raspbian versions have too-old Python versions.
+
 In general the minimum packages you would need for this project are obtained on the Pi by:
 
 ```sh
