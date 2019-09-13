@@ -1,8 +1,7 @@
 Systemd can start services at bootup.
 Users can define their own [systemd services](https://www.raspberrypi.org/documentation/linux/usage/systemd.md).
 
-Another approach is to use `cron` can be used to run code at bootup.
-
+Another approach is to use `cron`.
 
 Example `crontab -e`:
 
