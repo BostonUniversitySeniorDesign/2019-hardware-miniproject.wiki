@@ -13,4 +13,8 @@ That is extremely fast as compared to what can be done on the Pi Zero W CPU alon
 
 This is the type of video motion data I used as an input to the car-counting algorithm.
 
-[![cars on highway](https://img.youtube.com/vi/8CbgAg_twcc/0.jpg)](https://www.youtube.com/watch?v=8CbgAg_twcc)
+[![cars on highway](https://img.youtube.com/vi/8CbgAg_twcc/0.jpg)](https://www.youtube.com/watch?v=8CbgAg_twcc)\
+
+
+[![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
+
