@@ -1,14 +1,9 @@
 This miniproject uses a Raspberry Pi Zero W with a PiCamera module to measure relative rate of cars passing by on a street or highway.
 
-[![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
-Click the image above to show the 
+The 
 [motion vector signal](https://picamera.readthedocs.io/en/latest/recipes2.html#recording-motion-vector-data) 
-from the PiCamera library.
-The circle indicating the moving car(s) location and number of cars in the image are overlaid in post-processing onboard the Pi, using OpenCV and connected components algorithm.
-
-However, this level of processing is not necessary for relative activity counts.
-The motion data is a high SNR signal for stable camera platforms.
+from the PiCamera library is a high SNR signal for stable camera platforms.
 Cars normally travel in lanes -- a parallel 1-D problem.
 
 Computer Vision and Machine Learning algorithms can be burdensome on a CPU like the Pi Zero W
