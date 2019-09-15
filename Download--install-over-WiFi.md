@@ -14,6 +14,8 @@ This can be done on your phone or laptop.
 
 ## BU Guest Wifi
 
+It's usually easier (and faster) for quick projects like this to just use a hotspot as above.
+
 The BU Guest WiFi can be used by emailing `ithelp@bu.edu` with:
 
 1. WiFi MAC address of Pi
