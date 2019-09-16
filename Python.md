@@ -8,6 +8,20 @@ In general the minimum packages you would need for this project are obtained on 
 apt install git python3-pip python3-picamera python3-numpy python3-h5py
 ```
 
+## Development
+
+There are numerous IDEs for Python (including Visual Studio).
+I personally prefer Spyder, as it's lightweight, fast and yet powerful enough that I don't need anything else.
+For laptop development, 
+[Miniconda Python](https://docs.conda.io/en/latest/miniconda.html)
+is the easiest Python distribution--I use it for almost everything.
+Spyder is obtained by:
+
+```sh
+conda install spyder
+```
+
+
 ## HDF5
 
 HDF5 is a universal, self-describing, compact, lossless, performant data format with easy access from popular programming languages.
