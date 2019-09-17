@@ -6,7 +6,7 @@ SSH is built-in to MacOS, Linux and Windows 10 from the factory.
 From your laptop with the SD card having the [Pi operating system](https://github.com/BostonUniversitySeniorDesign/2019-hardware-miniproject/wiki/SD-card-&-OS) in your laptop, manipulate files **on the SD card** as follows.
 If on Windows, don't use Notepad or Wordpad or similar for this as they mess up the Unix-style `\n` text file line endings. On Windows, use Atom or Notepad++ or similar with Unix line endings--you'll need this in general for coding.
 
-1. [Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/) on the Pi by putting an empty file named `ssh` into SD card `/boot` partition
+1. [Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/) on the Pi by putting an empty file named `ssh` into SD card `/boot` partition. This file is erased by the Pi after the first bootup, and isn't necessary after that.
 2. edit /boot/config.txt, adding a line 
   ```ini
   dtoverlay=dwc2
@@ -38,7 +38,7 @@ If the Pi isn't fully booting, SSH won't work. You can check that it's fully boo
 If the Pi isn't showing up as an Ethernet gadget on your laptop, SSH won't work. Check that you see the Pi available as a network device via `ifconfig` or `ipconfig` (compare with / without Pi plugged into your laptop)
 
 
-**Important** change the Raspberry Pi default password.
+If your Pi is internet connected, consider changing the default password.
 The BU networks are constantly scanned by malware.
 Most computers are scanned hundreds or thousands of times a day for vulnerabilities.
 Numerous previous teams have had Raspberry Pi's (and other SSH servers with default passwords) hacked shortly after setup since they didn't change the default password.
