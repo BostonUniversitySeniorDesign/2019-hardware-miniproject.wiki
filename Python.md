@@ -8,6 +8,9 @@ In general the minimum packages you would need for this project are obtained on 
 apt install git python3-pip python3-picamera python3-numpy python3-h5py
 ```
 
+Many systems have multiple Python versions installed, and so does the Raspberry Pi with Raspbian Buster Lite.
+You want to have your Python commands use `python3` not just `python` to help ensure you're using the Python 3.7 installed from the factory with Raspbian Buster Lite.
+
 ## Development
 
 There are numerous IDEs for Python (including Visual Studio).
