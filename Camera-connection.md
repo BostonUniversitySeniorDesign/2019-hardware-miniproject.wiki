@@ -1,4 +1,5 @@
-The Python3 `picamera` module is an easy way to get data into Python for further processing and storage.
+The Python3 [picamera](https://picamera.readthedocs.io/)
+ module is an easy way to get data into Python for further processing and storage.
 I strongly recommend recording a snippet of video (say, 15 to 30 or 60 seconds or so) and then processing that on the Pi *after the camera recording stops*.
 The Pi Zero CPU may drop video frames if you try to process data while simultaneously recording, as the Pi Zero has a single-core CPU.
 An example of recording video that has worked for us is in [CaptureVideo.py:capture()](https://github.com/BostonUniversitySeniorDesign/2019-hardware-miniproject/blob/master/CaptureMotion.py).
