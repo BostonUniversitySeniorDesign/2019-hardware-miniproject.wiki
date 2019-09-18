@@ -1,5 +1,15 @@
+Embedded systems typically start themselves up when they're powered on.
+For example, you don't have to type commands into your refridgerator, you just plug it in and it runs.
+Likewise with security cameras, etc.
+
+Two of the ways useful for prototyping to have a program or service start automatically are by using `cron` or configuring a `systemd` service--consider one of the methods below.
+
+## Systemd 
+
 Systemd can start services at bootup.
 Users can define their own [systemd services](https://www.raspberrypi.org/documentation/linux/usage/systemd.md).
+
+## Cron
 
 Another approach is to use `cron`.
 
