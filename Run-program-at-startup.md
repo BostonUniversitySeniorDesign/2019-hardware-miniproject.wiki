@@ -4,6 +4,8 @@ Likewise with security cameras, etc.
 
 Two of the ways useful for prototyping to have a program or service start automatically are by using `cron` or configuring a `systemd` service--consider one of the methods below.
 
+Note: in general, I use the [nano](https://www.nano-editor.org/) text editor on embedded systems. `nano` is installed by default in many modern Linux systems.
+
 ## Systemd 
 
 Systemd can start 
