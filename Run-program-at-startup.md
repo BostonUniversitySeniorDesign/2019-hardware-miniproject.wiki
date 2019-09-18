@@ -6,8 +6,14 @@ Two of the ways useful for prototyping to have a program or service start automa
 
 ## Systemd 
 
-Systemd can start services at bootup.
-Users can define their own [systemd services](https://www.raspberrypi.org/documentation/linux/usage/systemd.md).
+Systemd can start 
+[services](https://www.freedesktop.org/software/systemd/man/systemd.service.html)
+at bootup.
+Users can define their own 
+[systemd services](https://www.raspberrypi.org/documentation/linux/usage/systemd.md).
+
+Note that [Restart=no](https://www.freedesktop.org/software/systemd/man/systemd.service.html#Restart=) should be used for the simple example program.
+We generally don't have time in the miniproject to develop a daemon--but in your full semester project you might well use a daemon.
 
 ## Cron
 
