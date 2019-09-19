@@ -4,6 +4,7 @@ Although the video data is ultimately processed on the Pi, to retrieve the video
 
 We've been seeing this semester that VLC and Windows Video Player may not be able to playback the .h264 videos from the Pi.
 So far we've found that using ffplay, which is part of [ffMpeg](https://ffmpeg.org/download.html) does work to playback the videos from the PiCamera.
+For MacOS, the ffplay binary is downloaded by itself, or if you have Homebrew via `brew install ffmpeg`.
 You do *not* compile ffmpeg, just download the binary executables if you need to playback your video on your laptop.
 
 
