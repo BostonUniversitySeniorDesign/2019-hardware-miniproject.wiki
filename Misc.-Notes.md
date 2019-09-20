@@ -5,6 +5,11 @@
 
 * lossless video time cut: `ffmpeg -i raw.avi -ss 00:10 -c:v copy rawcut.avi`
 * rotate video (lossy unless lossless codecs used): `ffmpeg -i raw.avi -vf "transpose=2" -c:v ffv1 rawrot.avi`
+* create an animated .git from several .jpg or .png images named sequentially
+
+    ```sh
+    ffmpeg -framerate 5 -pattern_type glob -i '*.png' out.gif
+    ```
 
 ## sudo
 
